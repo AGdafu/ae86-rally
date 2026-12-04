@@ -1,0 +1,24 @@
+<svg viewBox="0 0 600 207" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.0" stop-color="#515451" />
+      <stop offset="0.5" stop-color="#303431" />
+      <stop offset="1.0" stop-color="#191c1a" />
+    </linearGradient>
+    <linearGradient id="lcd" x2="0" y2="1">
+      <stop stop-color="#aab995" />
+      <stop offset=".45" stop-color="#c8d4ae" />
+      <stop offset="1" stop-color="#b3c29d" />
+    </linearGradient>
+  </defs>
+  <rect x="34" y="55" width="532" height="134" rx="8" fill="url(#shell)" stroke="#545852" stroke-width="1.8" />
+  <rect x="41" y="62" width="518" height="120" rx="4" fill="#454b3f" stroke="#121513" stroke-width="2" />
+  <rect x="48" y="69" width="504" height="106" rx="4" fill="url(#lcd)" stroke="#79826b" stroke-width="2" />
+  <text x="187" y="159" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="12" font-weight="600" letter-spacing="0" fill="#273326">km/h</text>
+  <path d="M213 80L213 163" fill="none" stroke="#75816c" stroke-width="1" />
+  <text x="252" y="98" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="9" font-weight="600" letter-spacing="1.3" fill="#273326">GEAR</text>
+  <text x="302" y="89" text-anchor="start" font-family="Bahnschrift,Arial" font-size="9" font-weight="700" letter-spacing="1.1" fill="#273326">ENGINE</text>
+  <path d="M302 124L523 124" fill="none" stroke="#7b8770" stroke-width="1" />
+  <text x="302" y="164" text-anchor="start" font-family="Bahnschrift,Arial" font-size="9" font-weight="600" letter-spacing="0" fill="#273326">TIRE</text>
+  <text x="521" y="164" text-anchor="end" font-family="Bahnschrift,Arial" font-size="9" font-weight="600" letter-spacing="0" fill="#273326">FUEL</text>
+</svg>

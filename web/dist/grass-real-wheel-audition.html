@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>真实车轮草地音效试听 v39</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, "Microsoft YaHei", sans-serif; background:#07100b; color:#f5f7f4; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:32px; background:radial-gradient(circle at 12% 0%,#20472f 0,#0c1710 34%,#060906 78%); }
+    main { max-width:1160px; margin:auto; }
+    h1 { margin:0 0 10px; font-size:clamp(30px,5vw,58px); letter-spacing:-.045em; }
+    .intro { max-width:900px; color:#b7c7bc; line-height:1.7; margin:0 0 22px; }
+    .notice { padding:14px 16px; border:1px solid #41694f; border-radius:14px; background:#10251a; color:#d6eadb; line-height:1.65; }
+    section { margin:22px 0; padding:20px; border:1px solid #2b4634; border-radius:18px; background:rgba(12,23,16,.94); box-shadow:0 18px 55px rgba(0,0,0,.32); }
+    header { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:14px; }
+    h2 { margin:0; font-size:24px; }
+    .tag { display:inline-block; margin-top:7px; padding:5px 9px; border-radius:999px; background:#20372a; color:#a9ceb5; font-size:12px; }
+    button { border:1px solid #5b8b69; background:#1f4c30; color:white; padding:10px 16px; border-radius:999px; cursor:pointer; }
+    button:hover { background:#2d6842; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; }
+    .card { min-width:0; padding:14px; border:1px solid #2b4133; border-radius:14px; background:#0a120d; transition:.16s ease; }
+    .card.playing { border-color:#74d792; box-shadow:0 0 0 1px #74d792 inset; transform:translateY(-2px); }
+    .num { display:grid; place-items:center; width:36px; height:36px; margin-bottom:10px; border-radius:50%; background:#dd7837; color:#fff; font-weight:800; font-size:19px; }
+    strong { display:block; min-height:43px; line-height:1.35; }
+    small { display:block; min-height:58px; margin:7px 0 10px; color:#99aa9f; line-height:1.5; }
+    audio { width:100%; height:38px; }
+    .sources { margin-top:24px; padding:18px; border-radius:16px; background:#0b1510; color:#b3c1b7; line-height:1.75; }
+    .sources a { color:#8ce5a7; }
+    .sources li + li { margin-top:7px; }
+    @media (max-width:640px) { body{padding:18px} header{align-items:flex-start;flex-direction:column} }
+  </style>
+</head>
+<body>
+<main>
+  <h1>真实车轮压草地 · 免费候选</h1>
+  <p class="intro">这次没有脚步、手搓草叶或付费预览。10 个候选全部取自真实带轮车辆在草地/林地行驶的免费录音，再削弱发动机低频并统一响度，方便直接比较。</p>
+  <div class="notice"><strong>试听说明：</strong>上组用于直行与小幅转向；下组用于侧滑和手刹漂移。下组是从真实越野车辆与草地接触声中截取并加强摩擦频段的候选纹理，不冒充“现场录到的汽车手刹甩尾”。选定后我再做无缝循环并接入游戏。</div>
+  <div id="groups"></div>
+  <aside class="sources">
+    <strong>免费来源与许可</strong>
+    <ul>
+      <li><a href="https://freesound.org/s/315967/" target="_blank" rel="noreferrer">CS279 — ATV foley &amp; drive in woods</a>：CC0，真实 ATV 在林地驾驶。</li>
+      <li><a href="https://freesound.org/s/858858/" target="_blank" rel="noreferrer">JW_Audio — VEHAtv Middleton Lakes</a>：CC BY，真实 ATV 草地录音。</li>
+      <li><a href="https://freesound.org/s/425619/" target="_blank" rel="noreferrer">Soundholder — Excavator driving on grass</a>：CC BY 3.0，真实带轮车辆在草地行驶/推压地面。</li>
+    </ul>
+  </aside>
+</main>
+<script>
+  const groups = [
+    {
+      id:'roll', title:'草地正常滚动 1–5', tag:'直行 / 小幅转向 / 持续滚动',
+      items:[
+        ['1 · 草地 ATV 原味','草叶与轮胎最自然，保留适量车身感；来源 858858。'],
+        ['2 · 柔软近轮','进一步削弱发动机，草毯感更软、更安静；来源 858858。'],
+        ['3 · 林地轻滚','轻微枝叶与胎纹变化，动态更活；CC0 来源 315967。'],
+        ['4 · 林地厚滚','更沉稳、更适合中速连续行驶；CC0 来源 315967。'],
+        ['5 · 厚重压草','轮胎压草与地面形变最明显，低频已大幅削弱；来源 425619。']
+      ]
+    },
+    {
+      id:'drift', title:'草地侧滑 / 手刹漂移 1–5', tag:'较大转向 / 侧滑 / 手刹',
+      items:[
+        ['1 · 柔草快速扫过','真实草地 ATV 片段，摩擦频段略加强，最柔和。'],
+        ['2 · 林地短促侧扫','颗粒适中、没有尖锐啸叫；CC0 来源。'],
+        ['3 · 林地高速侧扫','速度感更强，适合拉力车甩尾；CC0 来源。'],
+        ['4 · 厚草强摩擦','草叶与软土层更重，冲击感明显。'],
+        ['5 · 激烈压草','五个中最强、最粗糙，但仍不是砂纸式高频。']
+      ]
+    }
+  ];
+  const root=document.querySelector('#groups');
+  groups.forEach(group=>{
+    const section=document.createElement('section');
+    section.innerHTML=`<header><div><h2>${group.title}</h2><span class="tag">${group.tag}</span></div><button type="button">顺序播放 1–5</button></header><div class="grid"></div>`;
+    const grid=section.querySelector('.grid');
+    group.items.forEach((item,index)=>{
+      const card=document.createElement('article');
+      card.className='card';
+      card.innerHTML=`<span class="num">${index+1}</span><strong>${item[0]}</strong><small>${item[1]}</small><audio controls preload="metadata" src="./audio/audition/grass-real-wheel-v39/${group.id}-${index+1}.mp3"></audio>`;
+      const audio=card.querySelector('audio');
+      audio.addEventListener('play',()=>{
+        document.querySelectorAll('audio').forEach(other=>{ if(other!==audio) other.pause(); });
+        document.querySelectorAll('.card').forEach(node=>node.classList.remove('playing'));
+        card.classList.add('playing');
+      });
+      audio.addEventListener('pause',()=>card.classList.remove('playing'));
+      grid.append(card);
+    });
+    section.querySelector('button').addEventListener('click',()=>{
+      const players=[...section.querySelectorAll('audio')]; let index=0;
+      const next=()=>{ if(index>=players.length)return; const player=players[index++]; player.currentTime=0; player.onended=next; player.play(); };
+      next();
+    });
+    root.append(section);
+  });
+</script>
+</body>
+</html>

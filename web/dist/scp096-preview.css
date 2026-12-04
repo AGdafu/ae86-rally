@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; margin: 0; }
+body { overflow: hidden; background: #040606; color: #f4f6ed; font-family: Inter, "Microsoft YaHei", sans-serif; }
+.page { width: 100%; height: 100%; display: grid; grid-template-rows: auto 1fr; }
+.header { z-index: 2; display: flex; justify-content: space-between; gap: 28px; padding: 22px 30px; border-bottom: 1px solid #28302e; background: rgba(4,7,7,.94); }
+.eyebrow { color: #dfff2f; font: 800 11px/1 monospace; letter-spacing: .14em; }
+h1 { margin: 8px 0 0; font-size: clamp(26px, 4vw, 48px); line-height: .95; }
+.header p { max-width: 590px; margin: 0; color: #abb3ae; font-size: 13px; line-height: 1.7; }
+.stage { position: relative; min-height: 0; }
+.tag { position: absolute; z-index: 3; left: 26px; bottom: 24px; max-width: 480px; padding: 13px 16px; border-left: 3px solid #dfff2f; background: rgba(5,8,8,.82); backdrop-filter: blur(10px); color: #c9d0cb; font-size: 12px; line-height: 1.6; pointer-events: none; }
+.tag strong { color: #fff; }
+@media (max-width: 720px) { .header { display: block; } .header p { margin-top: 12px; } }

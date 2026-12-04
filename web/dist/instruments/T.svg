@@ -1,0 +1,14 @@
+<svg viewBox="0 0 600 207" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.0" stop-color="#515451" />
+      <stop offset="0.5" stop-color="#303431" />
+      <stop offset="1.0" stop-color="#191c1a" />
+    </linearGradient>
+  </defs>
+  <path d="M39 173L57 121L188 45H541L559 59V173L543 187H51Z" fill="url(#shell)" stroke="#62645c" stroke-width="2" />
+  <path d="M55 171L68 128L194 56H534L545 64V172Z" fill="#171819" stroke="none" stroke-width="1" />
+  <text x="183" y="157" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="9" font-weight="600" letter-spacing="1.3" fill="#a89d88">GEAR</text>
+  <text x="349" y="144" text-anchor="start" font-family="Bahnschrift,Arial" font-size="12" font-weight="600" letter-spacing="0" fill="#f5e6ca">km/h</text>
+  <text x="414" y="136" text-anchor="start" font-family="Bahnschrift,Arial" font-size="10" font-weight="650" letter-spacing="1" fill="#e8b174">FUEL</text>
+</svg>

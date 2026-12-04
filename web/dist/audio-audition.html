@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AE86 / Rally1 音效候选试听</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, "Microsoft YaHei", sans-serif; background: #080b0d; color: #f4f6f7; }
+    body { margin: 0; padding: 36px; background: radial-gradient(circle at 15% 0%, #17352c 0, #0b1111 35%, #07090a 75%); }
+    main { max-width: 1180px; margin: auto; }
+    h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 54px); letter-spacing: -0.04em; }
+    .intro { color: #aeb8b5; max-width: 820px; line-height: 1.7; margin-bottom: 28px; }
+    .routing { width: 100%; border-collapse: collapse; margin: 18px 0 30px; background: rgba(12,18,18,.86); border-radius: 14px; overflow: hidden; }
+    .routing th, .routing td { padding: 12px 14px; border-bottom: 1px solid #24302d; text-align: left; }
+    .routing th { color: #8ee4bf; font-size: 13px; letter-spacing: .04em; }
+    .routing td { color: #cad2cf; }
+    section { background: rgba(18,24,24,.88); border: 1px solid #26332f; border-radius: 18px; padding: 20px; margin: 18px 0; box-shadow: 0 14px 45px rgba(0,0,0,.28); }
+    header { display: flex; gap: 14px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    h2 { margin: 0; font-size: 22px; }
+    button { border: 1px solid #4c6d61; background: #173b30; color: #eafff6; padding: 10px 16px; border-radius: 999px; cursor: pointer; }
+    button:hover { background: #235344; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+    .card { padding: 14px; border-radius: 13px; background: #0e1414; border: 1px solid #24302d; }
+    .card.selected { border-color: #e7ae45; box-shadow: 0 0 0 1px #e7ae45 inset; }
+    .purpose { display: inline-block; margin: 0 0 12px; padding: 5px 9px; border-radius: 999px; background: #27322f; color: #b9c9c4; font-size: 12px; }
+    .selected-note { color: #f2c66f !important; font-weight: 700; }
+    .num { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #d34b2c; font-size: 18px; font-weight: 800; margin-bottom: 10px; }
+    .card strong { display: block; min-height: 42px; line-height: 1.35; }
+    .card small { display: block; color: #93a29e; min-height: 36px; margin: 6px 0 10px; line-height: 1.45; }
+    audio { width: 100%; height: 38px; }
+    .playing { border-color: #54d4a4; box-shadow: 0 0 0 1px #54d4a4 inset; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>车辆与路面音效候选</h1>
+  <p class="intro">最上方是重新筛选的 10 个 AE86 性能车现场录音候选，全部来自同一套 CC0 录音包，并统一到约 -18 LUFS 以便公平比较。游戏内 AE86 独立引擎增益为 1.25，Rally1 为 0.5。每个路面继续严格拆成“正常滚动”和“手刹漂移”两套。</p>
+  <table class="routing">
+    <thead><tr><th>路面</th><th>直行 / 小幅转向</th><th>拉手刹漂移</th></tr></thead>
+    <tbody>
+      <tr><td>柏油</td><td>安静的轮胎路噪（待单独整理）</td><td>现有轮胎啸叫，后续继续柔化</td></tr>
+      <tr><td>草地</td><td>已选 2“厚软草毯”</td><td>已选 3“自然草漂”</td></tr>
+      <tr><td>砂石</td><td>已选 4“干砂滚动”</td><td>已选 5“赛段尖石”</td></tr>
+    </tbody>
+  </table>
+  <div id="groups"></div>
+</main>
+<script>
+  const groups = [
+    { id:'ae86-new', title:'AE86 新引擎候选 1–10', purpose:'用途：AE86 发动机；1 号已接入游戏，独立增益 1.25', selected:1, items:[['低沉短升转','已选；源录音 006，已制作 350 ms 循环交叉淡化'],['圆润低中频','源录音 018；较柔和，机械噪声较少'],['远近动态通过','源录音 029；动态范围较大，适合做随车速变化'],['平滑中频加速','源录音 002；持续时间长，升转过程完整'],['干净短加速','源录音 050；短促、响应直接'],['清晰中高频','源录音 056；比前五个更轻、更明亮'],['紧凑升转','源录音 041；中频集中，存在感适中'],['轻快高转','源录音 025；转速感明显但不走拉力车尖锐路线'],['轻型长动态','源录音 067；整体偏轻，适合民用小车'],['明亮连续加速','源录音 068；十个候选中最清晰明亮']] },
+    { id:'rally-new', title:'新拉力赛车引擎候选 1–5', purpose:'用途：拉力车发动机；5 号已接入，独立增益 0.5', selected:5, items:[['轻型越野机舱','Suzuki Samurai 发动机实录；机械感紧凑'],['轻型越野排气','Suzuki Samurai 尾管实录；比 1 更厚'],['法系小车加速 A','Renault 19 机舱加速；偏柔和'],['法系小车加速 B','Renault 19 机舱加速；转速变化更明显'],['自然升转','已选；真实发动机怠速与升转，频谱最均衡']] },
+    { id:'ae86', title:'A186 轻型引擎 1–5', purpose:'用途：A186 发动机', selected:1, items:[['轻型游戏循环','已选；干净、最像游戏车'],['轻柔怠速循环','低调、机械感少'],['中频民用循环','温和但更有存在感'],['偏轻高频循环','更灵活、更年轻'],['朴素民用怠速','自然、低调']] },
+    { id:'grass-roll', title:'草地正常滚动 1–5', purpose:'用途：直行 / 小幅转向', selected:2, items:[['软湿草叶','最柔、几乎无碎粒'],['厚软草毯','已选；轻微轮胎压力'],['柔软自然','草叶与胎噪均衡'],['偏干草地','滚动纹理更清楚'],['高速压草','响应最快但仍柔和']] },
+    { id:'grass-drift', title:'草地手刹漂移 1–5', purpose:'用途：拉下手刹后的侧向摩擦', selected:3, items:[['柔和侧滑','草叶为主、砂粒很少'],['软草扫动','较温和的侧向层次'],['自然草漂','已选；摩擦与草叶均衡'],['干草甩尾','颗粒更明显'],['比赛式草漂','最强、最有冲击']] },
+    { id:'gravel-roll', title:'砂石正常滚动 1–5', purpose:'用途：直行 / 小幅转向', selected:4, items:[['细砂低速','最安静'],['柔和砂土','低频连续'],['标准滚动','均衡碎粒'],['干砂滚动','已选；颗粒更清楚'],['高速碎石','速度感最强']] },
+    { id:'gravel', title:'砂石手刹漂移 1–5', purpose:'用途：拉下手刹后的抛砂 / 侧滑', selected:5, items:[['厚重粗砂','低沉大颗粒'],['松散砂土','较软、连续'],['标准砂石','原始均衡'],['干燥碎石','颗粒清晰'],['赛段尖石','已选；最快、最锐利']] },
+  ];
+  const root = document.querySelector('#groups');
+  groups.forEach(group => {
+    const section = document.createElement('section');
+    section.innerHTML = `<header><div><h2>${group.title}</h2><span class="purpose">${group.purpose}</span></div><button type="button">顺序播放 1–${group.items.length}</button></header><div class="grid"></div>`;
+    const grid = section.querySelector('.grid');
+    group.items.forEach((item, index) => {
+      const card = document.createElement('article');
+      card.className = `card ${group.selected === index + 1 ? 'selected' : ''}`;
+      card.innerHTML = `<span class="num">${index + 1}</span><strong>${item[0]}</strong><small class="${group.selected === index + 1 ? 'selected-note' : ''}">${item[1]}</small><audio controls preload="metadata" src="./audio/audition/previews/${group.id}-${index + 1}.mp3"></audio>`;
+      const audio = card.querySelector('audio');
+      audio.addEventListener('play', () => { document.querySelectorAll('audio').forEach(other => { if (other !== audio) other.pause(); }); document.querySelectorAll('.card').forEach(node => node.classList.remove('playing')); card.classList.add('playing'); });
+      audio.addEventListener('ended', () => card.classList.remove('playing'));
+      grid.append(card);
+    });
+    section.querySelector('button').addEventListener('click', () => {
+      const players = [...section.querySelectorAll('audio')]; let index = 0;
+      const playNext = () => { if (index >= players.length) return; const player = players[index++]; player.currentTime = 0; player.play(); player.onended = playNext; };
+      playNext();
+    });
+    root.append(section);
+  });
+</script>
+</body>
+</html>

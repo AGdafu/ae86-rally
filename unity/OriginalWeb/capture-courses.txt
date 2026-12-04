@@ -1,0 +1,34 @@
+const vec3=v=>[v.x,v.y,v.z],quat4=v=>[v.x,v.y,v.z,v.w]
+function sampleCourse(p,body,track,car,input,dt){
+ window.snapshotTick=(window.snapshotTick||0)+1
+ if(window.snapshotTick<30)return
+ const world=p.world, own=body.collider(0)
+ if(!window.courseSnapshot){
+  const colliders=[], ids=new Map()
+  world.forEachCollider(c=>{
+   if(c.parent()?.handle===body.handle)return
+   const obj=p.colliderStates.get(c.handle)?.object
+   const shape={type:c.shapeType(),p:vec3(c.translation()),q:quat4(c.rotation()),mu:c.friction(),b:c.restitution(),name:obj?.name||obj?.parent?.name||''}
+   switch(shape.type){
+    case 1:shape.h=vec3(c.halfExtents());break
+    case 10:shape.h=[c.radius(),c.halfHeight()];break
+    case 6:case 9:shape.v=Array.from(c.vertices());shape.ix=Array.from(c.indices());break
+    default:throw Error('Unsupported collider '+shape.type)
+   }
+   ids.set(c.handle,colliders.length);colliders.push(shape)
+  })
+  window.courseSnapshot={track:track.id,car:car.id,model:car.model,length:track.lengthKm*1000,colliders,body:{mass:body.mass(),center:vec3(body.localCom()),inertia:vec3(body.principalInertia()),rotation:quat4(body.principalInertiaLocalFrame()),damp:body.angularDamping(),half:vec3(own.halfExtents()),radius:own.roundRadius(),offset:vec3(own.translationWrtParent())}}
+  if(new URLSearchParams(location.search).has('record')){
+   const rows=window.courseSteps=[],orig=world.step
+   world.step=function(...args){
+    const pos=body.translation(),loc={};track.distanceIndex.nearest(pos.x,pos.z,loc)
+    const row=[loc.progress*track.lengthKm*1000,...vec3(pos),...quat4(body.rotation()),...vec3(body.linvel()),...vec3(body.angvel())]
+    const ret=orig.apply(this,args);const contacts=[]
+    world.contactPairsWith(own,c=>world.contactPair(own,c,m=>{if(m.numSolverContacts())contacts.push([ids.get(c.handle),...vec3(m.normal())])}))
+    rows.push([...row,...vec3(body.translation()),...vec3(body.linvel()),contacts,[+input.forward,+input.back,+input.left,+input.right]])
+    return ret
+   }
+  }
+ }
+ if(window.courseSteps)driveTestLap(input,body.translation(),body.rotation(),body.linvel(),track,dt)
+}

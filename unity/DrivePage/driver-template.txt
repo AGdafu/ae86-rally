@@ -1,0 +1,40 @@
+/*IMPORTS*/
+import {stageSamplers} from './mountain-stage.js'
+/*DEFINITIONS*/
+export function createDrive(grid){
+  const track=createTrackRuntime(MOUNTAIN)
+  track.stageSurfaceAt=stageSamplers(grid).stageSurfaceAt
+  const driveConfig=DRIVE_CONFIGS.delta_loose, carSetup=DEFAULT_CAR_SETUP, weather=WEATHER_MODES.clear, graphics=DEFAULT_GRAPHICS_SETTINGS
+  const ref=current=>({current})
+  /*STATE*/
+  let elapsed=0, started=null, lastLap=null, laps=0, gate=0, prev=-5
+  const command=new Float32Array(6)
+  const info={track,command}
+  function step(x,z,fx,fz,fwd,side,yaw,delta,input){
+    elapsed+=delta
+    const state={clock:{elapsedTime:elapsed}},active=true
+    const forward={x:fx,z:fz},right={x:-fz,z:fx}
+    const velocity={x:fx*fwd-fz*side,z:fz*fwd+fx*side}
+    const rigid={angvel:()=>({y:yaw})}
+    const launch=launchState.current
+    let launchCharging=false,launchActive=false
+    /*ENV*/
+    /*DRIVE*/
+    const diffX=x+fx*2.2-track.finishPoint.x,diffZ=z+fz*2.2-track.finishPoint.z
+    const along=diffX*track.finishTangent.x+diffZ*track.finishTangent.z
+    const across=Math.abs(diffX*track.finishNormal.x+diffZ*track.finishNormal.z)
+    const cp=track.checkpoints[gate]
+    if(started!==null && cp && Math.hypot(x-cp.x,z-cp.z)<19)gate++
+    if(prev<0 && along>=0 && across<track.width/2+2 && fx*track.finishTangent.x+fz*track.finishTangent.z>.25){
+      if(started!==null && gate===track.checkpoints.length){lastLap=elapsed-started;laps++}
+      started=elapsed;gate=0
+    }
+    prev=along
+    const rpm=launchCharging ? .62+.38*launch.charge : Math.min(1,Math.abs(currentForward)/(gearTuning?.topSpeed ?? tuning.reverseSpeed*surfaceSpeed))
+    Object.assign(info,{x,z,fx,fz,rpm,boosting,throttle:forwardThrottle,speed:currentSpeedKmh,gear:gear.mode,lap:laps+1,lapTime:started===null?null:elapsed-started,lastLap,gate,drifting,braking,road:surfaceId})
+    command[0]=nextForward;command[1]=nextLateral;command[2]=yawState.current
+    command[4]=Number(forwardThrottle);command[5]=Number(braking)
+    return command
+  }
+  return {step,info}
+}

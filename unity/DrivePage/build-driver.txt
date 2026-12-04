@@ -1,0 +1,12 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import {rolldown} from 'rolldown'
+import * as T from 'three'
+import {MOUNTAIN,buildStage} from './dist/mountain-stage.js'
+const dest=process.argv[2]
+const b=await rolldown({input:'dist/unity-rally1-handling.tmp.js',treeshake:true})
+await b.write({file:path.join(dest,'handling.js'),format:'es',minify:true});await b.close()
+const curve=new T.CatmullRomCurve3(MOUNTAIN.points.map(([x,z])=>new T.Vector3(x,0,z)),true,'centripetal',.32)
+const {grid}=buildStage(curve)
+fs.writeFileSync(path.join(dest,'surface.bin'),Buffer.from(Float32Array.from(grid.coordinates).buffer))
+fs.writeFileSync(path.join(dest,'surface.json'),JSON.stringify(Object.fromEntries(['half','n','step','roadHalf','verge','training'].map(k=>[k,grid[k]]))))

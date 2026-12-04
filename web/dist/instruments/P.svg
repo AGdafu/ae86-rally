@@ -1,0 +1,104 @@
+<svg viewBox="0 0 600 207" xmlns="http://www.w3.org/2000/svg">
+  <defs />
+  <rect x="120" y="134" width="360" height="20" rx="5" fill="#3a3b36" stroke="#65645b" stroke-width="1" />
+  <circle cx="145" cy="132" r="51" fill="#424039" stroke="#858076" stroke-width="2" />
+  <circle cx="145" cy="132" r="46" fill="#222321" stroke="#121310" stroke-width="2" />
+  <path d="M106.85224357138159 130.89144405810737L114.67742437725202 132.55473758464944" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M108.77642743799495 124.5482599371164L112.49166564948266 126.03048968715574" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M111.7470335901904 118.622555976078L115.15759424760677 120.7125502349418" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M115.67824750831988 113.28551321109731L118.68560673823579 115.9228964714976" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M120.45650474905632 108.69130750317815L125.49106787745502 114.90847519483391" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M125.94377158161875 104.97265572416092L127.89825654760656 108.4626397524521" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M131.9815324898829 102.23698184740505L133.316759926818 106.00754781177376" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M138.39536934988803 100.56331369673498L139.07276736528414 104.50553793296729" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M145.0 100.0L145.0 108.0" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M151.60463065011194 100.56331369673497L150.92723263471586 104.50553793296729" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M158.01846751011706 102.23698184740505L156.683240073182 106.00754781177375" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M164.05622841838124 104.97265572416092L162.10174345239344 108.4626397524521" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M169.54349525094366 108.69130750317814L164.50893212254496 114.9084751948339" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M174.32175249168012 113.28551321109732L171.31439326176422 115.9228964714976" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M178.2529664098096 118.622555976078L174.84240575239323 120.7125502349418" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M181.22357256200505 124.5482599371164L177.50833435051734 126.03048968715574" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M183.1477564286184 130.89144405810737L175.32257562274796 132.55473758464944" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <circle cx="455" cy="132" r="51" fill="#424039" stroke="#858076" stroke-width="2" />
+  <circle cx="455" cy="132" r="46" fill="#222321" stroke="#121310" stroke-width="2" />
+  <path d="M416.85224357138156 130.89144405810737L424.677424377252 132.55473758464944" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M418.7764274379949 124.5482599371164L422.4916656494826 126.03048968715574" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M421.7470335901904 118.622555976078L425.15759424760677 120.7125502349418" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M425.6782475083199 113.28551321109731L428.6856067382358 115.9228964714976" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M430.4565047490563 108.69130750317815L435.491067877455 114.90847519483391" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M435.94377158161876 104.97265572416092L437.8982565476066 108.4626397524521" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M441.9815324898829 102.23698184740505L443.316759926818 106.00754781177376" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M448.395369349888 100.56331369673498L449.0727673652841 104.50553793296729" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M455.0 100.0L455.0 108.0" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M461.604630650112 100.56331369673497L460.92723263471584 104.50553793296729" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M468.0184675101171 102.23698184740505L466.683240073182 106.00754781177375" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M474.05622841838124 104.97265572416092L472.1017434523934 108.4626397524521" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M479.5434952509437 108.69130750317814L474.50893212254493 114.9084751948339" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <path d="M484.3217524916801 113.28551321109732L481.3143932617642 115.9228964714976" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M488.2529664098096 118.622555976078L484.84240575239323 120.7125502349418" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M491.2235725620051 124.5482599371164L487.5083343505174 126.03048968715574" fill="none" stroke="#d4d3c6" stroke-width="1" />
+  <path d="M493.14775642861844 130.89144405810737L485.322575622748 132.55473758464944" fill="none" stroke="#d4d3c6" stroke-width="1.8" />
+  <text x="455" y="155" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="9" font-weight="600" letter-spacing="1.3" fill="#bfc1b9">FUEL</text>
+  <circle cx="300" cy="108" r="91" fill="#777972" stroke="#aaa99b" stroke-width="2" />
+  <circle cx="300" cy="108" r="86" fill="#202522" stroke="#111613" stroke-width="3" />
+  <path d="M235.28698850116965 153.31253847173264L241.84020485548157 148.72392698092426" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M231.11879940956334 146.6830738853575L234.6064551356614 144.72443723293435" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M227.6274318628665 139.67351229712247L231.2918656925948 138.069790155496" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M224.84719177846364 132.35272913693615L228.65239725803514 131.11967956038242" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M222.8053975882784 124.79265787468515L230.62257251604768 123.09213555826135" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M221.52211180989667 117.06758320731844L225.49567576888927 116.60846507023902" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M221.00994391376386 109.25341114294983L225.00944042445937 109.1899472876106" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M221.27392642346754 101.42692315407778L225.26005673114008 101.75973717159283" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M222.31146546653576 93.6650217285573L230.17865883701313 95.11666509781733" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M224.11236626163463 86.043974731484L227.9547780964886 87.15567221343417" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M226.65893329173025 78.63866600283414L230.37240502379456 80.12531582547545" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M229.92614417892048 71.52185955443234L233.47418751163337 73.36885400737248" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M233.881895552456 64.76348459619274L240.57739980030857 69.1418659029074" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M238.48731849406934 58.42994841691269L241.60188464626836 60.93982444643609" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M243.69716046106984 52.58348387120062L246.5479371465853 55.38938342202591" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M249.46022993445644 47.2815378840835L252.01920563397763 50.3558903962818" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M255.71989942296938 42.576206981801704L260.20396024089655 49.201401211492666" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M262.41466188060014 38.51372539522366L264.3177169752533 42.03201778027562" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M269.4787350702428 35.13401076573807L271.02411557301537 38.8234279421564" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M276.84270793505493 32.47027191748383L278.01522905226733 36.29456194697832" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M284.4342226263301 30.548682549918198L286.01050387935993 38.39185393726825" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M292.17868548632845 29.388124056996134L292.5747014110713 33.36847220600899" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M300.0 29.0L300.0 33.0" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M307.8213145136715 29.388124056996134L307.4252985889286 33.36847220600899" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M315.5657773736699 30.548682549918183L313.98949612064 38.39185393726825" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M323.15729206494495 32.4702719174838L321.98477094773256 36.29456194697829" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M330.5212649297572 35.1340107657381L328.9758844269847 38.823427942156414" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M337.58533811939986 38.51372539522363L335.6822830247467 42.03201778027561" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M344.2801005770307 42.57620698180173L339.7960397591035 49.20140121149269" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M350.5397700655435 47.28153788408348L347.98079436602234 50.35589039628179" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M356.3028395389302 52.58348387120065L353.45206285341476 55.38938342202593" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M361.51268150593063 58.429948416912666L358.3981153537316 60.93982444643608" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M366.118104447544 64.76348459619271L359.42260019969143 69.14186590290737" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M370.0738558210795 71.52185955443235L366.5258124883666 73.36885400737248" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M373.34106670826975 78.63866600283416L369.62759497620544 80.12531582547545" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M375.88763373836537 86.04397473148401L372.0452219035114 87.15567221343419" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M377.68853453346424 93.66502172855724L369.82134116298687 95.11666509781728" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M378.7260735765325 101.4269231540778L374.7399432688599 101.75973717159285" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M378.9900560862361 109.25341114294977L374.9905595755406 109.18994728761054" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M378.47788819010333 117.06758320731844L374.50432423111073 116.60846507023902" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M377.19460241172163 124.79265787468509L369.3774274839524 123.09213555826129" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <path d="M375.1528082215363 132.35272913693623L371.34760274196486 131.1196795603825" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M372.3725681371335 139.67351229712247L368.7081343074052 138.06979015549604" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M368.88120059043666 146.68307388535752L365.3935448643386 144.72443723293435" fill="none" stroke="#f5e6ca" stroke-width="1" />
+  <path d="M364.7130114988304 153.31253847173264L358.1597951445184 148.72392698092426" fill="none" stroke="#f5e6ca" stroke-width="1.8" />
+  <text x="249.21257325408249" y="147.56173905376485" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">0</text>
+  <text x="239.41689430978812" y="125.17904795228455" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">25</text>
+  <text x="239.0292513788002" y="100.74976388823485" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">50</text>
+  <text x="248.10984207914268" y="78.06754487296138" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">75</text>
+  <text x="265.2485286610646" y="60.65474471989501" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">100</text>
+  <text x="287.78382028901854" y="51.215421748037066" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">125</text>
+  <text x="312.2161797109814" y="51.21542174803706" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">150</text>
+  <text x="334.75147133893546" y="60.65474471989503" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">175</text>
+  <text x="351.8901579208573" y="78.06754487296136" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">200</text>
+  <text x="360.9707486211998" y="100.7497638882348" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">225</text>
+  <text x="360.5831056902119" y="125.1790479522845" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">250</text>
+  <text x="350.7874267459175" y="147.56173905376485" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="10" font-weight="600" letter-spacing="0" fill="#f5e6ca">275</text>
+  <text x="300" y="148" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="9" font-weight="600" letter-spacing="1.3" fill="#a89d88">km/h</text>
+  <rect x="264" y="154" width="72" height="18" rx="2" fill="#100f0e" stroke="none" stroke-width="1" />
+</svg>

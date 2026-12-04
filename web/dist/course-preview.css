@@ -1,0 +1,54 @@
+/* Keep Shanghai's close curves legible at card size. The old global SVG
+   rule drew an 8 px glowing stroke inside a 118 px thumbnail. */
+.track-card > .course-preview {
+  grid-row: 1 / span 3;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid rgba(177, 198, 194, .12);
+  background: linear-gradient(145deg, #17242a, #101b21);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.track-card .course-preview__drawing {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 7;
+  padding: 0;
+  background: none;
+}
+.course-preview__drawing path, .course-preview__drawing line {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: none;
+}
+.course-preview__guides path { stroke: rgba(172, 195, 195, .17); stroke-width: .7; }
+.course-preview__route { stroke: #e6f29b; stroke-width: 2.2; }
+.course-preview__pit { stroke: #74cbe2; stroke-width: 1.2; stroke-dasharray: 3 2.5; }
+.course-preview__arrow { stroke: #fff; stroke-width: 1.35; }
+.course-preview__finish-shadow { stroke: #101b21; stroke-width: 4; }
+.course-preview__finish { stroke: #fff; stroke-width: 1.7; }
+.course-preview__legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  padding: 0 5px 9px;
+  color: #b9c8cd;
+  font-size: 8px;
+  font-weight: 650;
+  line-height: 1.2;
+}
+.course-preview__legend span { display: inline-flex; align-items: center; gap: 4px; }
+.course-preview__legend i { width: 8px; height: 0; border-top: 2px solid #fff; }
+.course-preview__legend .course-preview__pit-key { width: 12px; border-top: 1px dashed #74cbe2; }
+
+@media (max-width: 450px) {
+  .course-preview__route { stroke-width: 1.8; }
+  .course-preview__legend { font-size: 7px; gap: 6px; }
+}

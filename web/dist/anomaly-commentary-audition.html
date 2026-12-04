@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>异常播报 · 三案试听</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 12% 0,#263139 0,#090d10 42%,#030506 100%);color:#edf3f4;font-family:"Microsoft YaHei",sans-serif}.wrap{width:min(1160px,calc(100% - 34px));margin:auto;padding:42px 0 80px}.eyebrow{color:#def132;font:900 11px/1 monospace;letter-spacing:.24em}h1{margin:11px 0 7px;font-size:clamp(34px,5vw,68px);letter-spacing:-.055em}header p{margin:0 0 28px;color:#97a4aa}.group{margin:0 0 20px;border:1px solid #283238;border-top:3px solid #def132;background:rgba(7,11,14,.87)}.group>header{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:17px 19px;border-bottom:1px solid #252e33}.group h2{margin:0;font-size:19px}.group header span{color:#748087;font:800 10px/1 monospace;letter-spacing:.14em}.options{display:grid;grid-template-columns:repeat(3,1fr)}.option{position:relative;min-height:185px;padding:20px;border:0;border-right:1px solid #252e33;background:transparent;color:inherit;text-align:left;cursor:pointer;transition:.18s}.option:last-child{border-right:0}.option:hover,.option.playing{background:#171e20}.option:hover{box-shadow:inset 0 -3px #def132}.option.selected{background:rgba(222,241,50,.075);box-shadow:inset 0 -3px #def132}.letter{display:block;margin-bottom:14px;color:#def132;font:900 28px/1 monospace}.option p{margin:0;color:#e5ebec;font-size:14px;line-height:1.72}.option small{position:absolute;left:20px;bottom:17px;color:#728087;font:800 9px/1 monospace;letter-spacing:.1em}.option.playing small,.option.selected small{color:#def132}.note{padding:15px 18px;border-left:3px solid #def132;background:#0c1114;color:#aab5b8;font-size:13px;line-height:1.65}@media(max-width:780px){.options{grid-template-columns:1fr}.option{min-height:150px;border-right:0;border-bottom:1px solid #252e33}.option:last-child{border-bottom:0}.wrap{padding-top:26px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header><div class="eyebrow">ANOMALY COMMENTARY · WORDING AUDITION</div><h1>异常播报 · 每类三案</h1><p>点击任意卡片试听；再次点击可重新播放。请按“观众 B、圈数 A……”的格式选择。</p></header>
+    <div id="groups"></div>
+    <div class="note">这页只比较台词内容，不会修改正式游戏。当前使用浏览器中文声线即时朗读；选定六条后，再统一生成正式赛事解说音频并装入游戏。</div>
+  </main>
+  <script>
+    const groups=[
+      ['观众消失','AUDIENCE VANISHED',[
+        '今天到场人数创下本赛季新高，主看台几乎座无虚席。',
+        '刚才暖场车经过主看台时，掌声几乎盖过了引擎声。',
+        '主看台出口已在发车前封闭。比赛结束之前，那里不会有人离场。'],0],
+      ['圈数牌翻转','LAP BOARD INVERTED',[
+        '主看台的机械圈数牌刚做完固定检查，数字框已经锁死，不可能自行转动。',
+        '那块圈数牌仍由同一位老计时员负责。十二年来，他从没把数字的方向挂错。',
+        '转播组刚刚校正了镜头方向。如果画面里的数字颠倒，问题不会出在摄像机上。'],0],
+      ['天气播报矛盾','WEATHER CONTRADICTION',[
+        '维修区确认所有车辆继续使用干胎。天气雷达显示，这个决定至少十分钟内不用改变。',
+        '各车组刚刚拒绝了雨胎，维修区一致认为赛道会保持全干。',
+        '赛事总监已经关闭雨胎准备程序。维修区报告，赛道上没有值得处理的水量。'],0],
+      ['血月','RED MOON',[
+        '天文台确认今晚月色正常，转播团队可以继续使用原有白平衡。',
+        '云层已经散开，银白色的月光会替车手照亮一部分长直道。',
+        '天空曝光已经校准。除了常见的冷色月光，画面里不该再有别的颜色。'],1],
+      ['尾灯异常','TAIL-LIGHT ANOMALY',[
+        '灯光检录已经结束，赛会没有发现任何车辆尾灯故障。',
+        '所有赛车的制动灯都通过了测试，松开刹车后不会继续点亮。',
+        '后方转播镜头已经准备好，今晚不会有异常红光干扰画面。'],0],
+      ['正常轮误进站','RED PIT TRAP',[
+        '车辆编号确认……本轮没有异常申报。你为什么进来了？',
+        '检修记录是空的。这里没有任何东西在等你……至少刚才没有。',
+        '控制中心没有召回你。现在，检修站也不打算放你走。'],2]
+    ];
+    const root=document.querySelector('#groups');
+    groups.forEach(([title,code,lines,selected])=>{const section=document.createElement('section');section.className='group';section.innerHTML=`<header><h2>${title}</h2><span>${selected===null?'等待选择':`已选 ${'ABC'[selected]}`} · ${code}</span></header><div class="options"></div>`;const options=section.querySelector('.options');lines.forEach((line,index)=>{const button=document.createElement('button');button.className=`option ${selected===index?'selected':''}`;button.innerHTML=`<span class="letter">${'ABC'[index]}</span><p>${line}</p><small>${selected===index?'已选用 · 点击试听':'点击试听'}</small>`;button.onclick=()=>{speechSynthesis.cancel();document.querySelectorAll('.option').forEach(el=>el.classList.remove('playing'));button.classList.add('playing');button.querySelector('small').textContent='正在播放';const utterance=new SpeechSynthesisUtterance(line);utterance.lang='zh-CN';utterance.rate=.93;utterance.pitch=.98;const voices=speechSynthesis.getVoices();utterance.voice=voices.find(v=>v.lang.toLowerCase().startsWith('zh-cn'))||voices.find(v=>v.lang.toLowerCase().startsWith('zh'))||null;utterance.onend=()=>{button.classList.remove('playing');button.querySelector('small').textContent=selected===index?'已选用 · 点击试听':'点击试听'};utterance.onerror=utterance.onend;speechSynthesis.speak(utterance)};options.appendChild(button)});root.appendChild(section)});
+  </script>
+</body>
+</html>

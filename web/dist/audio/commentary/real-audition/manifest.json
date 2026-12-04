@@ -1,0 +1,56 @@
+[
+  {
+    "row": 0,
+    "label": 0,
+    "speaker": "SSB0005",
+    "filename": "01-SSB0005.wav"
+  },
+  {
+    "row": 1,
+    "label": 1,
+    "speaker": "SSB0009",
+    "filename": "02-SSB0009.wav"
+  },
+  {
+    "row": 10,
+    "label": 2,
+    "speaker": "SSB0011",
+    "filename": "03-SSB0011.wav"
+  },
+  {
+    "row": 17,
+    "label": 3,
+    "speaker": "SSB0012",
+    "filename": "04-SSB0012.wav"
+  },
+  {
+    "row": 30,
+    "label": 4,
+    "speaker": "SSB0016",
+    "filename": "05-SSB0016.wav"
+  },
+  {
+    "row": 41,
+    "label": 5,
+    "speaker": "SSB0018",
+    "filename": "06-SSB0018.wav"
+  },
+  {
+    "row": 83,
+    "label": 6,
+    "speaker": "SSB0033",
+    "filename": "07-SSB0033.wav"
+  },
+  {
+    "row": 87,
+    "label": 7,
+    "speaker": "SSB0038",
+    "filename": "08-SSB0038.wav"
+  },
+  {
+    "row": 88,
+    "label": 8,
+    "speaker": "SSB0043",
+    "filename": "09-SSB0043.wav"
+  }
+]
